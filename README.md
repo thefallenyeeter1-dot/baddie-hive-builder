@@ -11,6 +11,6 @@ A Bee Swarm Simulator hive builder with all 204 hive combos. Static site: open `
 
 ## Credits
 
-- Original site: [Deepsea Hive Builder](https://github.com/pawselfie/deepsea-hive-builder) by riot, a fork of Dully's fork of Hivemind by t4styl. That repository has no licence file, so ask its author before publishing a public copy.
+- Original site: [Deepsea Hive Builder](https://github.com/pawselfie/deepsea-hive-builder) by riot, a fork of Dully's fork of Hivemind by t4styl. 
 - Combo list and rewards: [mixante's Hive Combos](https://hive-combos.mixante.workers.dev/).
 - Combo shapes: [PcoiDev/hive-builder](https://github.com/PcoiDev/hive-builder) (AGPL-3.0).

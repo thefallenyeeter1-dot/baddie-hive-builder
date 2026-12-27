@@ -735,12 +735,12 @@ function draw() {
         fill(select('body').style('color'));
         let textY = height / 2 + map(sin(frameCount * 0.025), -1, 1, -20, 20);
         noStroke();
-        text('Deepsea Hive Builder', width/2, textY);
+        text('Baddie Hive Builder', width/2, textY);
         textSize(25);
         text("now with all 204 hive combos", width/2, textY+35);
         textSize(15);
         text("remake of the fork by riot (original fork by dully, original project by t4styl)", width/2, textY+65);
-        select('#headerTitle').html('&nbsp&nbspDeepsea Hive Builder');
+        select('#headerTitle').html('&nbsp&nbspBaddie Hive Builder');
         if (store.get('hive')) {
             select('#appButton-2').attribute('data-status', 'active');
         } else {
@@ -748,7 +748,7 @@ function draw() {
         }
     }
     if (mode == 'app') {
-        select('#headerTitle').html(`&nbsp&nbspDeepsea Hive Builder - ${hive.name}`);
+        select('#headerTitle').html(`&nbsp&nbspBaddie Hive Builder - ${hive.name}`);
         drawHive(width / 2 - 140, height-17.5, 30, hive.slots, hive.level, hive.mutation, hive.beequip, hive.partialBee, hive.partialBeequip, hive.partialLevel, hive.partialMutation, hive.beequipTokens, hive.partialBeequipTokens);
         hexes = hexes.splice(0, hive.slots.length < 25 ? 25 : hive.slots.length);
         drawComboOverlay();

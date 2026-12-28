@@ -6,7 +6,6 @@ A Bee Swarm Simulator hive builder with all 204 hive combos. Static site: open `
 
 - `combosData.js`: every combo's shape, bees, mutation, bonus and reward. A cell is `[column, row, bee code]`; a lowercase code means the bee must be gifted.
 - `combos.js`: finds, draws and places combos, and runs the combos panel.
-- `backgrounds.js`: picks the background photo from `assets/backgrounds` for the page and the exported image.
 - `main.js`, `drawHive.js`, `particles.js`, `style.css`: the original builder, with small changes.
 
 ## Credits

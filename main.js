@@ -621,6 +621,7 @@ function setup() {
     select('#appButton-1').mouseClicked(newHive);
     select('#appButton-2').mouseClicked(loadHive);
     select('#appButton-3').mouseClicked(importText);
+    select('#appButton-4').mouseClicked(startScreenshotImport);
     select('#menuButton').mouseClicked(setMode.bind(null, 'menu'));
 
     select('#addSlot').mouseClicked(addSlot);

@@ -77,6 +77,20 @@
             <button id="bqp-picker-cancel">Cancel</button>
         </div>
     </div>
+    <input type="file" id="ss-file-input" accept="image/*" style="display:none">
+    <div id="ss-overlay">
+        <div id="ss-box">
+            <p id="ss-caveat">Best-effort import: bee species and levels are guesses and are often wrong — double-check every slot afterward in the normal builder.</p>
+            <p id="ss-instructions">Click the center of slot 1.</p>
+            <div id="ss-canvas-wrap">
+                <canvas id="ss-canvas"></canvas>
+            </div>
+            <div id="ss-buttons">
+                <button id="ss-cancel">Cancel</button>
+                <button id="ss-confirm" disabled>Confirm &amp; Analyze</button>
+            </div>
+        </div>
+    </div>
     <footer>
         <span class="credits">Combo list from <a href="https://hive-combos.mixante.workers.dev/" target="_blank" rel="noopener">mixante's Hive Combos</a>, shapes from <a href="https://github.com/PcoiDev/hive-builder" target="_blank" rel="noopener">PcoiDev</a></span>
         <div id="multSeltCon" data-status="inactive"></div>
@@ -87,6 +101,7 @@
             <button id="appButton-1" class="appButton">Start a new hive</button>
             <button id="appButton-2" class="appButton" data-status="inactive">Continue working on saved hive</button>
             <button id="appButton-3" class="appButton">Import hive code</button>
+            <button id="appButton-4" class="appButton">Import from screenshot</button>
         </div>
     </div>
     <div id="app" data-status="inactive">
@@ -519,11 +534,13 @@
     </div>
 <div id="bee-tooltip"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.2/p5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 <script src="drawHive.js"></script>
 <script src="combosData.js"></script>
 <script src="main.js"></script>
 <script src="combos.js"></script>
 <script src="backgrounds.js"></script>
 <script src="particles.js"></script>
+<script src="screenshotImport.js"></script>
 </body>
 </html>
